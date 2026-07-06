@@ -1,0 +1,4 @@
+# Kenney Space Kit (CC0)
+# https://kenney.nl/assets/space-kit
+# Models used: spaceCraft3, rocksOre, rocksSmall, rocksTallOre, rocks,
+# satelliteDishLarge, metalStructureCross, metalStructureBottom, craterLarge
